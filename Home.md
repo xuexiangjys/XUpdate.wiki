@@ -12,7 +12,7 @@
 
 ## 如何使用
 
-* [更新实体字段介绍]()
-* [基础使用]()
-* [高阶使用]()
-* [常见问题]()
+* [更新实体字段介绍](https://github.com/xuexiangjys/XUpdate/wiki/%E6%9B%B4%E6%96%B0%E5%AE%9E%E4%BD%93%E5%AD%97%E6%AE%B5%E4%BB%8B%E7%BB%8D)
+* [基础使用](https://github.com/xuexiangjys/XUpdate/wiki/%E5%9F%BA%E7%A1%80%E4%BD%BF%E7%94%A8)
+* [高阶使用](https://github.com/xuexiangjys/XUpdate/wiki/%E9%AB%98%E9%98%B6%E4%BD%BF%E7%94%A8)
+* [常见问题](https://github.com/xuexiangjys/XUpdate/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
