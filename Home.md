@@ -16,3 +16,8 @@
 * [基础使用](https://github.com/xuexiangjys/XUpdate/wiki/%E5%9F%BA%E7%A1%80%E4%BD%BF%E7%94%A8)
 * [高阶使用](https://github.com/xuexiangjys/XUpdate/wiki/%E9%AB%98%E9%98%B6%E4%BD%BF%E7%94%A8)
 * [常见问题](https://github.com/xuexiangjys/XUpdate/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+
+## 配套设置
+
+* [后台版本更新管理服务](https://github.com/xuexiangjys/XUpdateService)
+* [后台版本更新管理系统](https://github.com/xuexiangjys/xupdate-management)
