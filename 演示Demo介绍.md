@@ -6,25 +6,35 @@
 
 * 默认版本更新
 
-![](https://github.com/xuexiangjys/XUpdate/blob/master/img/update_1.png)
+![update_1.png](https://img.rruu.net/image/5f7d94985a53e)
 
 * 强制版本更新
 
-![](https://github.com/xuexiangjys/XUpdate/blob/master/img/update_2.png)
+![update_2.png](https://img.rruu.net/image/5f7d94985cec9)
 
 * 自定义提示弹窗主题
 
-![](https://github.com/xuexiangjys/XUpdate/blob/master/img/update_3.png)
+![update_3.png](https://img.rruu.net/image/5f7d94985f77c)
 
 * 使用系统弹窗提示
 
-![](https://github.com/xuexiangjys/XUpdate/blob/master/img/update_4.png)
+![update_4.png](https://img.rruu.net/image/5f7d9498525c7)
 
 #### APK下载
 
-[![Github](https://img.shields.io/badge/downloads-Github-blue.svg)](https://github.com/xuexiangjys/XUpdate/blob/master/apk/xupdate_demo_1.0.apk?raw=true)
+#### 蒲公英下载
 
-![](https://github.com/xuexiangjys/XUpdate/blob/master/img/download.png)
+> 蒲公英下载的密码: xuexiangjys
+
+[![downloads](https://img.shields.io/badge/downloads-2.1M-blue.svg)](https://www.pgyer.com/xupdate)
+
+![xupdate_download_pugongying.png](https://img.rruu.net/image/5f7d94983032e)
+
+#### Github下载
+
+[![downloads](https://img.shields.io/badge/downloads-2.1M-blue.svg)](https://github.com/xuexiangjys/XUpdate/blob/master/apk/xupdate_demo_1.0.apk?raw=true)
+
+![xupdate_download.png](https://img.rruu.net/image/5f7d949839379)
 
 #### 版本更新服务搭建
 
