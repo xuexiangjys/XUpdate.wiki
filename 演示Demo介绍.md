@@ -6,19 +6,27 @@
 
 * 默认版本更新
 
-![update_1.png](https://img.rruu.net/image/5f7d94985a53e)
+![xupdate_default.png](https://img.rruu.net/image/5f9d7b77af102)
+
+* 后台更新
+
+![xupdate_background.png](https://img.rruu.net/image/5f9d7b769901a)
 
 * 强制版本更新
 
-![update_2.png](https://img.rruu.net/image/5f7d94985cec9)
+![xupdate_force.png](https://img.rruu.net/image/5f9d7b774b990)
+
+* 可忽略版本更新
+
+![xupdate_ignore.png](https://img.rruu.net/image/5f9d7b77ad3be)
 
 * 自定义提示弹窗主题
 
-![update_3.png](https://img.rruu.net/image/5f7d94985f77c)
+![xupdate_custom.png](https://img.rruu.net/image/5f9d7b76cee50)
 
 * 使用系统弹窗提示
 
-![update_4.png](https://img.rruu.net/image/5f7d9498525c7)
+![xupdate_system.png](https://img.rruu.net/image/5f9d7b77ab42f)
 
 #### APK下载
 
