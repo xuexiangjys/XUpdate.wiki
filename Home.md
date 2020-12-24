@@ -19,6 +19,7 @@
 
 ## 配套设施
 
+* [XUpdate简化库](https://github.com/xuexiangjys/XUpdateAPI)
 * [后台版本更新管理服务](https://github.com/xuexiangjys/XUpdateService)
 * [后台版本更新管理系统](https://github.com/xuexiangjys/xupdate-management)
 * [Flutter插件](https://github.com/xuexiangjys/flutter_xupdate)
