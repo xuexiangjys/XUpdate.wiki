@@ -6,27 +6,27 @@
 
 * 默认版本更新
 
-![xupdate_default.png](https://img.rruu.net/image/5f9d7b77af102)
+![xupdate_default.png](https://ss.im5i.com/2021/06/14/6TPSz.png)
 
 * 后台更新
 
-![xupdate_background.png](https://img.rruu.net/image/5f9d7b769901a)
+![xupdate_background.png](https://ss.im5i.com/2021/06/14/6TgXW.png)
 
 * 强制版本更新
 
-![xupdate_force.png](https://img.rruu.net/image/5f9d7b774b990)
+![xupdate_force.png](https://ss.im5i.com/2021/06/14/6Tlw8.png)
 
 * 可忽略版本更新
 
-![xupdate_ignore.png](https://img.rruu.net/image/5f9d7b77ad3be)
+![xupdate_ignore.png](https://ss.im5i.com/2021/06/14/6TVu5.png)
 
 * 自定义提示弹窗主题
 
-![xupdate_custom.png](https://img.rruu.net/image/5f9d7b76cee50)
+![xupdate_custom.png](https://ss.im5i.com/2021/06/14/6TGDG.png)
 
 * 使用系统弹窗提示
 
-![xupdate_system.png](https://img.rruu.net/image/5f9d7b77ab42f)
+![xupdate_system.png](https://ss.im5i.com/2021/06/14/6Td86.png)
 
 #### APK下载
 
@@ -36,13 +36,13 @@
 
 [![downloads](https://img.shields.io/badge/downloads-2.1M-blue.svg)](https://www.pgyer.com/xupdate)
 
-![xupdate_download_pugongying.png](https://img.rruu.net/image/5f7d94983032e)
+[![xupdate_download_pugongying.png](https://ss.im5i.com/2021/06/14/6jaJj.png)](https://www.pgyer.com/xupdate)
 
 #### Github下载
 
 [![downloads](https://img.shields.io/badge/downloads-2.1M-blue.svg)](https://github.com/xuexiangjys/XUpdate/blob/master/apk/xupdate_demo_1.0.apk?raw=true)
 
-![xupdate_download.png](https://img.rruu.net/image/5f7d949839379)
+[![xupdate_download.png](https://ss.im5i.com/2021/06/14/6jDhD.png)](https://github.com/xuexiangjys/XUpdate/blob/master/apk/xupdate_demo_1.0.apk?raw=true)
 
 #### 版本更新服务搭建
 
